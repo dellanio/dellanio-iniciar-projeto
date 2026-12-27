@@ -53,13 +53,28 @@ curl -fsSL https://raw.githubusercontent.com/dellanio/dellanio-iniciar-projeto/m
 
 ## What it may run on your machine
 
-The first step of the skill installs third-party tools that are missing: [ai-memory](https://github.com/akitaonrails/ai-memory), [Superpowers](https://github.com/obra/superpowers), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and [Impeccable](https://github.com/pbakaus/impeccable). Some of these commands download and run a remote script. Review them, and use your agent's permission prompts.
+The first step of the skill installs third-party tools that are missing: [ai-memory](https://github.com/akitaonrails/ai-memory), [Superpowers](https://github.com/obra/superpowers), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and [Impeccable](https://github.com/pbakaus/impeccable). One of them ships as a remote installer script: the skill downloads it to a file so it can be read before it runs. Use your agent's permission prompts.
 
 ## Your own notes (optional)
 
 The skill works by itself. If you keep a notes vault, point to it in your global `CLAUDE.md` or `AGENTS.md`, or in `SECOND_BRAIN_DIR`. Notes tagged `padrao-claude-code` then take priority over the built-in rules. The vault is only read.
 
-## Development
+## Privacy
+
+This skill has no code of its own that collects, stores or sends data. It is a text file your agent reads. The install commands connect to GitHub, npm and the plugin marketplaces, and each third-party tool has its own privacy terms; ai-memory, for one, records project memory. If you point the skill to a notes vault, your agent reads those notes and sends what it reads to the model provider you use.
+
+## Limitations
+
+- The skill text is in Brazilian Portuguese only.
+- Third-party install commands may change; check each project's documentation if one fails.
+- Native Windows support in ai-memory is experimental.
+- The plan is guidance for an agent, and results vary between agents.
+
+## Build
+
+There is nothing to build: the repository holds Markdown and JSON.
+
+## Tests
 
 ```sh
 python3 scripts/check.py

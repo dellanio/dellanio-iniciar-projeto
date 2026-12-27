@@ -15,10 +15,15 @@ Confira primeiro o que já existe e instale só o que falta. Se uma instalação
 
 | Ferramenta | Para quê | Instalar |
 |---|---|---|
-| [ai-memory](https://github.com/akitaonrails/ai-memory) | Memória do projeto | Linux, macOS e sessão na nuvem: `curl -fsSL https://github.com/akitaonrails/ai-memory/releases/latest/download/install.sh \| sh` e depois `ai-memory setup`. Windows (suporte nativo experimental): `irm https://github.com/akitaonrails/ai-memory/releases/latest/download/install.ps1 \| iex` e depois `ai-memory setup`. |
+| [ai-memory](https://github.com/akitaonrails/ai-memory) | Memória do projeto | Baixe o instalador, leia e só então execute (veja abaixo); depois `ai-memory setup`. |
 | [Superpowers](https://github.com/obra/superpowers) | Planejamento | Claude Code: `claude plugin install superpowers@claude-plugins-official`. Codex: `/plugins` e escolha superpowers. |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Construir UI e interfaces | Claude Code: `claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` e `claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill`. Codex: `npm install -g ui-ux-pro-max-cli` e `uipro init --ai codex`. |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Revisar layout | Na pasta do projeto: `npx impeccable install --providers=claude,codex --scope=project`. |
+
+Instalador do ai-memory: nunca passe um script remoto direto para o shell. Baixe, confira o conteúdo, execute e apague o arquivo. Os endereços são `https://github.com/akitaonrails/ai-memory/releases/latest/download/` seguido de `install.sh` ou `install.ps1`.
+
+- Linux, macOS e sessão na nuvem: `curl -fsSLo install-ai-memory.sh <endereço>` e, depois de ler, `sh install-ai-memory.sh`.
+- Windows (suporte nativo experimental): `irm <endereço> -OutFile install-ai-memory.ps1` e, depois de ler, `powershell -ExecutionPolicy Bypass -File install-ai-memory.ps1`.
 
 No Codex, aprove os hooks novos em `/hooks`. Se a ferramenta criar arquivos no projeto e o repositório for virar público, ponha essas pastas no `.gitignore`.
 
