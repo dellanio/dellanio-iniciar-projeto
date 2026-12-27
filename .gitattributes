@@ -1,0 +1,2 @@
+# Changes to line endings break the frontmatter check.
+* text=auto eol=lf

@@ -1,0 +1,12 @@
+{
+  "name": "dellanio-iniciar-projeto",
+  "owner": { "name": "Dellanio" },
+  "description": "Skill de início de projeto: ferramentas, padrão por tipo e plano com campos obrigatórios.",
+  "plugins": [
+    {
+      "name": "iniciar-projeto",
+      "source": "./",
+      "description": "Inicia projetos com plano, fases, critérios de aceite e regras por tipo."
+    }
+  ]
+}
