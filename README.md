@@ -51,6 +51,25 @@ mkdir -p .agents/skills/iniciar-projeto
 curl -fsSL https://raw.githubusercontent.com/dellanio/dellanio-iniciar-projeto/main/skills/iniciar-projeto/SKILL.md -o .agents/skills/iniciar-projeto/SKILL.md
 ```
 
+### Prompt for a cloud session
+
+Paste this prompt to start a new project in a cloud session. It is written in Portuguese; fill in the last three lines.
+
+Open the session in your project's repository, not in dellanio-iniciar-projeto. In Codex cloud, turn on internet access for the environment, or the installs fail.
+
+```text
+Vamos começar um projeto novo seguindo o repositório público https://github.com/dellanio/dellanio-iniciar-projeto
+
+1. Baixe https://raw.githubusercontent.com/dellanio/dellanio-iniciar-projeto/main/skills/iniciar-projeto/SKILL.md para .claude/skills/iniciar-projeto/SKILL.md (no Codex, .agents/skills/iniciar-projeto/SKILL.md). Leia o arquivo inteiro e siga, mesmo que a skill não apareça na sua lista.
+2. Faça a seção 0: instale o que faltar de ai-memory, Superpowers, UI UX Pro Max e Impeccable. Se um plugin recém-instalado não carregar nesta sessão, leia o SKILL.md dele no disco e siga. Diga o que instalou e o que falhou.
+3. Entregue o plano com os campos da seção 2, com no máximo três perguntas. Não escreva código antes do meu OK.
+Se o repositório do projeto for público, não faça commit das pastas de agente.
+
+Projeto: <nome>
+O que é: <sistema web, jogo, app Android ou programa Windows> para <quem>, que faz <o quê>
+Repositório: <privado ou público>
+```
+
 ## What it may run on your machine
 
 The first step of the skill installs third-party tools that are missing: [ai-memory](https://github.com/akitaonrails/ai-memory), [Superpowers](https://github.com/obra/superpowers), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and [Impeccable](https://github.com/pbakaus/impeccable). One of them ships as a remote installer script: the skill downloads it to a file so it can be read before it runs. Use your agent's permission prompts.
@@ -69,6 +88,7 @@ This skill has no code of its own that collects, stores or sends data. It is a t
 - Third-party install commands may change; check each project's documentation if one fails.
 - Native Windows support in ai-memory is experimental.
 - The plan is guidance for an agent, and results vary between agents.
+- The cloud session prompt has not been tested in a cloud session yet.
 
 ## Build
 
