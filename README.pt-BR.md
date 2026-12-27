@@ -51,6 +51,25 @@ mkdir -p .agents/skills/iniciar-projeto
 curl -fsSL https://raw.githubusercontent.com/dellanio/dellanio-iniciar-projeto/main/skills/iniciar-projeto/SKILL.md -o .agents/skills/iniciar-projeto/SKILL.md
 ```
 
+### Prompt para uma sessão na nuvem
+
+Cole este prompt para começar um projeto novo numa sessão na nuvem e preencha as três últimas linhas.
+
+Abra a sessão no repositório do projeto, não no dellanio-iniciar-projeto. No Codex na nuvem, ligue o acesso à internet do ambiente, senão as instalações falham.
+
+```text
+Vamos começar um projeto novo seguindo o repositório público https://github.com/dellanio/dellanio-iniciar-projeto
+
+1. Baixe https://raw.githubusercontent.com/dellanio/dellanio-iniciar-projeto/main/skills/iniciar-projeto/SKILL.md para .claude/skills/iniciar-projeto/SKILL.md (no Codex, .agents/skills/iniciar-projeto/SKILL.md). Leia o arquivo inteiro e siga, mesmo que a skill não apareça na sua lista.
+2. Faça a seção 0: instale o que faltar de ai-memory, Superpowers, UI UX Pro Max e Impeccable. Se um plugin recém-instalado não carregar nesta sessão, leia o SKILL.md dele no disco e siga. Diga o que instalou e o que falhou.
+3. Entregue o plano com os campos da seção 2, com no máximo três perguntas. Não escreva código antes do meu OK.
+Se o repositório do projeto for público, não faça commit das pastas de agente.
+
+Projeto: <nome>
+O que é: <sistema web, jogo, app Android ou programa Windows> para <quem>, que faz <o quê>
+Repositório: <privado ou público>
+```
+
 ## O que ela pode rodar no seu computador
 
 O primeiro passo instala ferramentas de terceiros que faltarem: [ai-memory](https://github.com/akitaonrails/ai-memory), [Superpowers](https://github.com/obra/superpowers), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) e [Impeccable](https://github.com/pbakaus/impeccable). Uma delas vem como script instalador remoto: a skill o baixa para um arquivo, para ser lido antes de rodar. Use os pedidos de permissão do seu agente.
@@ -69,6 +88,7 @@ A skill não tem código próprio que colete, grave ou envie dados: é um texto 
 - Comandos de instalação de terceiros podem mudar; se um falhar, confira a documentação do projeto.
 - O suporte nativo do ai-memory no Windows é experimental.
 - O plano é orientação para um agente, e o resultado varia entre agentes.
+- O prompt para sessão na nuvem ainda não foi testado em sessão na nuvem.
 
 ## Build
 
