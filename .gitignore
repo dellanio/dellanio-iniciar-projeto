@@ -1,0 +1,6 @@
+.claude/
+.agents/
+.impeccable/
+.ai-memory/
+.env*
+.tmp-*
