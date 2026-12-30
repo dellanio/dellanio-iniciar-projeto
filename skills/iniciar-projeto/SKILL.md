@@ -100,7 +100,7 @@ Todos são obrigatórios. Faça no máximo três perguntas, com a sua recomenda�
 - Kotlin com Jetpack Compose e Material 3, salvo motivo em contrário. Confira na documentação oficial o `minSdk` e o `targetSdk` atuais.
 - Chave de assinatura fora do repositório. Dependências travadas e lint de release.
 - Só as permissões que a função usa.
-- Teste em aparelho ou emulador, com tema claro e escuro, texto longo e fonte grande. No aparelho, instale com `adb install -r --user 0` para não duplicar o app em outro perfil.
+- Teste em aparelho ou emulador, com tema claro e escuro, texto longo e fonte grande. Se o aparelho tiver app duplicado ou perfil de trabalho, instale com `adb install -r --user 0`, para o app ficar só no perfil principal e não aparecer duas vezes.
 - Loja e APK avulso têm assinaturas que podem não se atualizar um ao outro: decida antes. Envio para revisão só com OK.
 
 ### Programa ou componente Windows
