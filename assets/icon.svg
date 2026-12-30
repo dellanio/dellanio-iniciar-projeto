@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="iniciar-projeto">
+  <rect width="128" height="128" rx="28" fill="#1f2430"/>
+  <g fill="none" stroke="#e2ff26" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 38l8 8 14-16"/>
+    <path d="M28 68l8 8 14-16"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+    <path d="M64 40h36"/>
+    <path d="M64 70h36"/>
+    <path d="M28 100h72" stroke-opacity=".35"/>
+  </g>
+</svg>

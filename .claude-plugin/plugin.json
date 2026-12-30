@@ -1,6 +1,6 @@
 {
   "name": "iniciar-projeto",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Inicia projetos com plano, fases, critérios de aceite e regras por tipo: sistema, jogo, Android, Windows e publicação.",
   "author": { "name": "Dellanio" },
   "repository": "https://github.com/dellanio/dellanio-iniciar-projeto",
