@@ -40,15 +40,14 @@ Quando você diz que quer começar, planejar ou retomar um projeto, o agente car
 ## 🏗️ Como funciona
 
 ```mermaid
-flowchart TD
-    A["Você: quero criar um app"] --> B["Confere e instala as ferramentas que faltam"]
-    B --> C{"Tem vault de notas?"}
-    C -->|Sim| D["Regras das suas notas"]
-    C -->|Não| E["Regras da skill para o tipo do projeto"]
-    D --> F["Plano com 11 campos e até 3 perguntas"]
+flowchart LR
+    A["Quero criar<br/>um app"] --> B["Confere as<br/>ferramentas"]
+    B --> C{"Tem<br/>vault?"}
+    C -->|Sim| D["Suas<br/>notas"]
+    C -->|Não| E["Regras<br/>da skill"]
+    D --> F["Plano e até<br/>3 perguntas"]
     E --> F
-    F --> G["Especificação antes do código e prévia antes das telas"]
-    G --> H["Uma branch e um PR por fase, com teste"]
+    F --> G["Fases<br/>com teste"]
 ```
 
 ---

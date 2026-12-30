@@ -40,15 +40,14 @@ When you say you want to start, plan or resume a project, the agent loads this s
 ## 🏗️ How it works
 
 ```mermaid
-flowchart TD
-    A["You: I want to build an app"] --> B["Check and install missing tools"]
-    B --> C{"Notes vault?"}
-    C -->|Yes| D["Rules from your notes"]
-    C -->|No| E["Skill rules for the project type"]
-    D --> F["Plan with 11 fields and up to 3 questions"]
+flowchart LR
+    A["I want to<br/>build an app"] --> B["Check the<br/>tools"]
+    B --> C{"Notes<br/>vault?"}
+    C -->|Yes| D["Your<br/>notes"]
+    C -->|No| E["Skill<br/>rules"]
+    D --> F["Plan and up to<br/>3 questions"]
     E --> F
-    F --> G["Spec before code, preview before screens"]
-    G --> H["One branch and one PR per phase, with tests"]
+    F --> G["Phases<br/>with tests"]
 ```
 
 ---
